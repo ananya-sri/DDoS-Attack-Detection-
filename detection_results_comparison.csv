@@ -1,0 +1,4 @@
+Algorithm,Precision,Recall,F1-Score,Accuracy,Avg Time (s)
+Normal Traffic,0.0000,0.0000,0.0000,0.0000,0.0009
+Resource Consumption Attack,1.0000,1.0000,1.0000,1.0000,0.0012
+Bandwidth Consumption Attack,0.8333,1.0000,0.9091,0.8333,0.0008
